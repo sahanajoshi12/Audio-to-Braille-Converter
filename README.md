@@ -32,6 +32,19 @@ Developed an Arduino-based electromechanical Braille display system that convert
 4. The PCA9685 driver controls six servo motors to generate the required physical dot arrangement.
 5. An IR sensor detects hand presence before displaying each character.
 6. A buzzer provides feedback during operation.
+## Hardware Implementation
+
+### Complete Prototype
+![Final Prototype](final_prototype.jpeg)
+
+### Input Unit
+![Input Unit](input_unit.jpeg)
+
+### Output Unit
+![Output Unit](output_unit.jpeg)
+
+### Indication Unit
+![Indication Unit](indication_unit.jpeg)
 
 ## Achievement
 🏆 **First Prize – Intercollege Hackathon**
