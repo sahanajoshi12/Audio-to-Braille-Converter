@@ -1,44 +1,48 @@
 # Audio-to-Braille Converter
 
 ## Project Overview
-An Arduino-based electromechanical prototype developed to convert audio input into physical Braille output, helping visually impaired individuals access information through tactile reading.
-
-## Objectives
-- Develop an assistive technology solution for visually impaired individuals.
-- Generate physical Braille patterns using an electromechanical mechanism.
-- Integrate embedded systems with mechanical actuation.
-
-## Technologies Used
-- Arduino
-- Embedded C/C++
-- Stepper Motor
-- Motor Driver
-- Electromechanical Design
-
-## Hardware Components
-- Arduino
-- Stepper Motor
-- Cam Mechanism
-- Motor Driver
-- Audio Input System
-
-## Working Principle
-The system processes audio input and uses an Arduino-controlled stepper motor and cam mechanism to generate corresponding physical Braille output.
+Developed an Arduino-based electromechanical Braille display system that converts received text messages into physical six-dot Braille patterns. The system uses Bluetooth communication and servo motor actuation to provide tactile output for visually impaired individuals.
 
 ## Key Features
-- Audio-based input processing.
-- Arduino-based control.
-- Stepper motor-driven mechanism.
-- Physical Braille generation.
+- **Bluetooth Communication:** Receives text input through Bluetooth using Arduino serial communication.
+- **Six-Dot Braille Display:** Converts alphabetic characters (A–Z) into corresponding six-dot Braille patterns.
+- **Servo Motor Control:** Controls six servo motors using the PCA9685 PWM Servo Driver.
+- **IR Sensor Integration:** Detects hand presence before displaying Braille characters.
+- **Buzzer Feedback:** Provides audio alerts during system operation.
+
+## Components Used
+- Arduino
+- PCA9685 16-Channel PWM Servo Driver
+- 6 Servo Motors
+- Bluetooth Module
+- IR Sensor
+- Buzzer
+
+## Technologies Used
+- Embedded C/C++
+- Arduino IDE
+- I2C Communication
+- PWM Servo Control
+- Bluetooth Serial Communication
+
+## Working Principle
+1. Text input is transmitted to the Arduino through Bluetooth.
+2. The Arduino receives the message through serial communication.
+3. Each alphabetic character is mapped to its corresponding six-dot Braille pattern.
+4. The PCA9685 driver controls six servo motors to generate the required physical dot arrangement.
+5. An IR sensor detects hand presence before displaying each character.
+6. A buzzer provides feedback during operation.
 
 ## Achievement
 🏆 **First Prize – Intercollege Hackathon**
 
 ## Applications
-Assistive technology for visually impaired individuals.
+- Assistive technology for visually impaired individuals.
+- Tactile communication systems.
+- Accessible learning solutions.
 
-## Project Contents
+## Repository Contents
 - Arduino source code
-- Circuit diagram
 - Hardware prototype photographs
+- Circuit diagram
 - Project documentation
