@@ -41,8 +41,41 @@ Developed an Arduino-based electromechanical Braille display system that convert
 - Tactile communication systems.
 - Accessible learning solutions.
 
-## Repository Contents
-- Arduino source code
-- Hardware prototype photographs
-- Circuit diagram
-- Project documentation
+## Repository Structure
+
+| Folder/File | Description |
+|---|---|
+| `audio_to_braille_converter.ino` | Arduino source code |
+| `images/` | Hardware prototype photographs |
+| `Circuit_Diagram/` | Circuit diagrams and connections |
+| `3D_Models/` | Mechanical design and 3D models |
+| `Flowchart/` | System workflow and flowchart |
+
+## Hardware Implementation
+
+The prototype integrates six servo motors controlled through a PCA9685 PWM driver to generate tactile Braille patterns. Bluetooth serial communication is used to receive text input, while an IR sensor and buzzer provide additional interaction and feedback.
+
+## Project Achievement
+
+🏆 First Prize – Intercollege Hackathon
+
+## Technologies Used
+
+- Arduino / Embedded C++
+- Bluetooth Serial Communication
+- I2C Communication
+- PCA9685 PWM Servo Driver
+- Servo Motor Control
+- IR Sensor Interfacing
+- Electromechanical Design
+
+## Project Gallery
+
+![Final Prototype](images/final_prototype.jpeg)
+
+![Input Unit](images/input_unit.jpeg)
+
+![Output Unit](images/output_unit.jpeg)
+
+![Indication Unit](images/indication_unit.jpeg)
+
